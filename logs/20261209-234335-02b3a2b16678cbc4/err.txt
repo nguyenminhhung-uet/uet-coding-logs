@@ -1,0 +1,12 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-ztkb4qfu\main.py", line 6, in <module>
+    for k, v in kq.items():
+                ~~~~~~~~^^
+RuntimeError: dictionary changed size during iteration
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-jlw07wu0\main.py", line 6, in <module>
+    for k, v in kq.items():
+                ~~~~~~~~^^
+RuntimeError: dictionary changed size during iteration

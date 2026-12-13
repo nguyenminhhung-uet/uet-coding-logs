@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-64xtgjxf\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-py704mp1\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-5dlf2_ag\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-ilgvx4ul\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-c_tf3s8b\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined

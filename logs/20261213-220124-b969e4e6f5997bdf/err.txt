@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-ep0fcoj5\main.py", line 6
+    d[ds[i] = int(ds[i + 1])
+     ^
+SyntaxError: '[' was never closed
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-8mg1bgzo\main.py", line 6
+    d[ds[i] = int(ds[i + 1])
+     ^
+SyntaxError: '[' was never closed
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-zyjso_ds\main.py", line 6
+    d[ds[i] = int(ds[i + 1])
+     ^
+SyntaxError: '[' was never closed
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-p3o93kdb\main.py", line 6
+    d[ds[i] = int(ds[i + 1])
+     ^
+SyntaxError: '[' was never closed
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-i87md7ya\main.py", line 6
+    d[ds[i] = int(ds[i + 1])
+     ^
+SyntaxError: '[' was never closed

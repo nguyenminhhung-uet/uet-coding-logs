@@ -1,0 +1,120 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-f8yk2xg1\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    a:1 b:2 a:3
+     ^
+SyntaxError: invalid syntax
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-27huf06x\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    x:10 y:20 z:30
+     ^
+SyntaxError: invalid syntax
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-n6i17lgc\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    id:1 id:2 id:1
+      ^
+SyntaxError: invalid syntax
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-lwhvnidz\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    k:v
+     ^
+SyntaxError: invalid syntax
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-y95qg9qm\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    name:Alice name:Bob age:20
+        ^
+SyntaxError: invalid syntax
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-tctrsjg6\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    a:1 b:2 a:3
+     ^
+SyntaxError: invalid syntax
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-_i2044f3\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    x:10 y:20 z:30
+     ^
+SyntaxError: invalid syntax
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-pd9xi7ww\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    id:1 id:2 id:1
+      ^
+SyntaxError: invalid syntax
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-gtt0subv\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    k:v
+     ^
+SyntaxError: invalid syntax
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-dbb9ivfa\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    name:Alice name:Bob age:20
+        ^
+SyntaxError: invalid syntax
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-lhh1df3y\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    a:1 b:2 a:3
+     ^
+SyntaxError: invalid syntax
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-ofims17w\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    x:10 y:20 z:30
+     ^
+SyntaxError: invalid syntax
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-g4jv0u_q\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    id:1 id:2 id:1
+      ^
+SyntaxError: invalid syntax
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-weo4fg_m\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    k:v
+     ^
+SyntaxError: invalid syntax
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-jwfynkmc\main.py", line 1, in <module>
+    n = eval(input())
+  File "<string>", line 1
+    name:Alice name:Bob age:20
+        ^
+SyntaxError: invalid syntax

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-5u6vsh1m\main.py", line 5
+    so = next[k for k, v in kq.items() if v == max(kq.values())]
+         ^^^^
+SyntaxError: invalid syntax. Did you mean 'not'?
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-0286wj0e\main.py", line 5
+    so = next[k for k, v in kq.items() if v == max(kq.values())]
+         ^^^^
+SyntaxError: invalid syntax. Did you mean 'not'?
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-rt6qc_xk\main.py", line 5
+    so = next[k for k, v in kq.items() if v == max(kq.values())]
+         ^^^^
+SyntaxError: invalid syntax. Did you mean 'not'?
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-dxibtde1\main.py", line 5
+    so = next[k for k, v in kq.items() if v == max(kq.values())]
+         ^^^^
+SyntaxError: invalid syntax. Did you mean 'not'?
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-pupm6juq\main.py", line 5
+    so = next[k for k, v in kq.items() if v == max(kq.values())]
+         ^^^^
+SyntaxError: invalid syntax. Did you mean 'not'?

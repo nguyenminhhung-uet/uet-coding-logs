@@ -1,0 +1,12 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-253lal4z\main.py", line 2, in <module>
+    ds2 = list(map(int, input().split()))
+                        ~~~~~^^
+EOFError: EOF when reading a line
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-0d12sdi2\main.py", line 2, in <module>
+    ds2 = list(map(int, input().split()))
+                        ~~~~~^^
+EOFError: EOF when reading a line

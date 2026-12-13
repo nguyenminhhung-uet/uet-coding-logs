@@ -1,0 +1,12 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-2cnl05r9\main.py", line 6, in <module>
+    print(min(*so))
+          ~~~^^^^^
+TypeError: 'int' object is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-j3ve97cn\main.py", line 6, in <module>
+    print(min(*so))
+          ~~~^^^^^
+TypeError: 'int' object is not iterable

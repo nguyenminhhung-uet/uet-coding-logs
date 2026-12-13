@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-hh50zkva\main.py", line 6
+    dsm{k} += 1
+       ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-r7ihd83n\main.py", line 6
+    dsm{k} += 1
+       ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-wkbx421p\main.py", line 6
+    dsm{k} += 1
+       ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-5kv4ifka\main.py", line 6
+    dsm{k} += 1
+       ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-ie3oe_ef\main.py", line 6
+    dsm{k} += 1
+       ^
+SyntaxError: invalid syntax

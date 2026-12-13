@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-ju2097jd\main.py", line 11
+    dt = Vo danh
+            ^^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-qqw28ihj\main.py", line 11
+    dt = Vo danh
+            ^^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-apencjdq\main.py", line 11
+    dt = Vo danh
+            ^^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-bojoknw5\main.py", line 11
+    dt = Vo danh
+            ^^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-vgc9lf1m\main.py", line 11
+    dt = Vo danh
+            ^^^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-cblar9hv\main.py", line 11
+    dt = Vo danh
+            ^^^^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-20kgbwsk\main.py", line 11
+    dt = Vo danh
+            ^^^^
+SyntaxError: invalid syntax

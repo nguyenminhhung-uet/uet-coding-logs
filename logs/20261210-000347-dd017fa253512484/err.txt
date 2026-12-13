@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-085f771z\main.py", line 4
+    kq.get(i, 0) += 1
+    ^^^^^^^^^^^^
+SyntaxError: 'function call' is an illegal expression for augmented assignment
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-79rho0ip\main.py", line 4
+    kq.get(i, 0) += 1
+    ^^^^^^^^^^^^
+SyntaxError: 'function call' is an illegal expression for augmented assignment
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-xqoowmu6\main.py", line 4
+    kq.get(i, 0) += 1
+    ^^^^^^^^^^^^
+SyntaxError: 'function call' is an illegal expression for augmented assignment
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-_9rzlqnw\main.py", line 4
+    kq.get(i, 0) += 1
+    ^^^^^^^^^^^^
+SyntaxError: 'function call' is an illegal expression for augmented assignment
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-ub35t8na\main.py", line 4
+    kq.get(i, 0) += 1
+    ^^^^^^^^^^^^
+SyntaxError: 'function call' is an illegal expression for augmented assignment

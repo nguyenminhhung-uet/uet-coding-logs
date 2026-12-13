@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-23wsc6o1\main.py", line 5
+    so = next( for k, v in kq.items() if v == max(kq.values()))
+               ^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-hwt0ln_0\main.py", line 5
+    so = next( for k, v in kq.items() if v == max(kq.values()))
+               ^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-ayc2hhz2\main.py", line 5
+    so = next( for k, v in kq.items() if v == max(kq.values()))
+               ^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-_zvv95y7\main.py", line 5
+    so = next( for k, v in kq.items() if v == max(kq.values()))
+               ^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-da9zu0gs\main.py", line 5
+    so = next( for k, v in kq.items() if v == max(kq.values()))
+               ^^^
+SyntaxError: invalid syntax

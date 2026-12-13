@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-13qiyd1g\main.py", line 3
+    for _ in range n:
+                   ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-52azevy0\main.py", line 3
+    for _ in range n:
+                   ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-j7r7d5wv\main.py", line 3
+    for _ in range n:
+                   ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-fx4g73op\main.py", line 3
+    for _ in range n:
+                   ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-lse9hevz\main.py", line 3
+    for _ in range n:
+                   ^
+SyntaxError: invalid syntax

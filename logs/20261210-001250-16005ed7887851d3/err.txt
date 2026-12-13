@@ -1,0 +1,27 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-hhl5r5b6\main.py", line 1, in <module>
+    n = dict(input().split())
+ValueError: dictionary update sequence element #0 has length 1; 2 is required
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-lpp078ff\main.py", line 1, in <module>
+    n = dict(input().split())
+ValueError: dictionary update sequence element #0 has length 1; 2 is required
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-0qzjoae_\main.py", line 2, in <module>
+    for k, v in n:
+        ^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-wl7ui364\main.py", line 2, in <module>
+    for k, v in n:
+        ^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-hmp6lttu\main.py", line 1, in <module>
+    n = dict(input().split())
+ValueError: dictionary update sequence element #0 has length 4; 2 is required

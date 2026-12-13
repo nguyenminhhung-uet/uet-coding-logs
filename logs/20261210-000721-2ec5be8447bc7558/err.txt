@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-2_a1fjiu\main.py", line 5
+    so = [k for k, v in kq.items() if v == max(kq.values())])
+                                                            ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-z59fpeog\main.py", line 5
+    so = [k for k, v in kq.items() if v == max(kq.values())])
+                                                            ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-vxzs5wjq\main.py", line 5
+    so = [k for k, v in kq.items() if v == max(kq.values())])
+                                                            ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-0voh0uix\main.py", line 5
+    so = [k for k, v in kq.items() if v == max(kq.values())])
+                                                            ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-u1zff1n8\main.py", line 5
+    so = [k for k, v in kq.items() if v == max(kq.values())])
+                                                            ^
+SyntaxError: unmatched ')'

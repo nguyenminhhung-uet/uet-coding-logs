@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-dht1urkh\main.py", line 1
+    ds = list(map, int(input())
+             ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-9o45yhrn\main.py", line 1
+    ds = list(map, int(input())
+             ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-9w7436yt\main.py", line 1
+    ds = list(map, int(input())
+             ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-x632gpc4\main.py", line 1
+    ds = list(map, int(input())
+             ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-qnqoaxx5\main.py", line 1
+    ds = list(map, int(input())
+             ^
+SyntaxError: '(' was never closed

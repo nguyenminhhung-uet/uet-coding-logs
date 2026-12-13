@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-v5wr19nc\main.py", line 5, in <module>
+    cd += n
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-_wp09pps\main.py", line 5, in <module>
+    cd += n
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-knb2cxkt\main.py", line 5, in <module>
+    cd += n
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-vc5rafn_\main.py", line 5, in <module>
+    cd += n
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-9gifn6_x\main.py", line 5, in <module>
+    cd += n
+TypeError: unsupported operand type(s) for +=: 'int' and 'list'

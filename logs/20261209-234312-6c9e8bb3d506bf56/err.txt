@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-s3o3fa0q\main.py", line 10
+    elif:
+        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-xark4ldd\main.py", line 10
+    elif:
+        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-odvbwwsi\main.py", line 10
+    elif:
+        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-u0ftekib\main.py", line 10
+    elif:
+        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-lv6pbvh2\main.py", line 10
+    elif:
+        ^
+SyntaxError: invalid syntax

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-zjlervf2\main.py", line 2
+    print v for k,v in n.items
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-gy_ir973\main.py", line 2
+    print v for k,v in n.items
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-2weza162\main.py", line 2
+    print v for k,v in n.items
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-y4bzkxs3\main.py", line 2
+    print v for k,v in n.items
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-9wqdj987\main.py", line 2
+    print v for k,v in n.items
+    ^^^^^^^
+SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
