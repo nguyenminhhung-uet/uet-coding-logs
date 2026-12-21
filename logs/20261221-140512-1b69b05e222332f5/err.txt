@@ -1,0 +1,36 @@
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-2vr_x2ni\main.py", line 14, in <module>
+    if is_prime(n):
+       ~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-2vr_x2ni\main.py", line 7, in is_prime
+    for i in range(2, int(x**0.5) + 1):
+                      ~~~^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'complex'
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-kubnpwhk\main.py", line 14, in <module>
+    if is_prime(n):
+       ~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-kubnpwhk\main.py", line 7, in is_prime
+    for i in range(2, int(x**0.5) + 1):
+                      ~~~^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'complex'
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-wjs61ij4\main.py", line 14, in <module>
+    if is_prime(n):
+       ~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-wjs61ij4\main.py", line 7, in is_prime
+    for i in range(2, int(x**0.5) + 1):
+                      ~~~^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'complex'
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-bnj5p2i5\main.py", line 14, in <module>
+    if is_prime(n):
+       ~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-bnj5p2i5\main.py", line 7, in is_prime
+    for i in range(2, int(x**0.5) + 1):
+                      ~~~^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'complex'

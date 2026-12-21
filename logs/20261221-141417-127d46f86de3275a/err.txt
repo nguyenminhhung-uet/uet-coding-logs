@@ -1,0 +1,75 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-hfem4bmq\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-_9xqi0ry\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-x7kympxl\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-n_rgoxq_\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-yuu7d8oh\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #6 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-ot3un9uv\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #7 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-r4s2bz4q\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #8 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-dklc7j3e\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #9 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-zd3s4fy3\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #10 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-4cvyei63\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #11 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-g5qn20n8\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #12 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-c480jqn0\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #13 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-uwunxxbd\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #14 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-n4cw_59b\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #15 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-j4aq7nfx\main.py", line 4
+    is_prime(x) = True
+    ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?

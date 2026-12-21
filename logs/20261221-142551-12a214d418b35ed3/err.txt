@@ -1,0 +1,54 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-k58inp4_\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-k58inp4_\main.py", line 5, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-wcpn6u1y\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-wcpn6u1y\main.py", line 5, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-b51mynt_\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-b51mynt_\main.py", line 5, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-gpnizvh7\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-gpnizvh7\main.py", line 5, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-73edufrg\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-73edufrg\main.py", line 5, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-1mep9iao\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-1mep9iao\main.py", line 5, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero

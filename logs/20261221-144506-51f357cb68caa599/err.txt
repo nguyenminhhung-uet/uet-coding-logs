@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-ggt9feet\main.py", line 9
+    giong_a = (if a[i] == a[j])
+               ^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-y63y2po9\main.py", line 9
+    giong_a = (if a[i] == a[j])
+               ^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-85bulke_\main.py", line 9
+    giong_a = (if a[i] == a[j])
+               ^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-vihsoy89\main.py", line 9
+    giong_a = (if a[i] == a[j])
+               ^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-64gqdiz7\main.py", line 9
+    giong_a = (if a[i] == a[j])
+               ^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-e0l7b6cs\main.py", line 9
+    giong_a = (if a[i] == a[j])
+               ^^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-jv6mmsfe\main.py", line 9
+    giong_a = (if a[i] == a[j])
+               ^^
+SyntaxError: invalid syntax

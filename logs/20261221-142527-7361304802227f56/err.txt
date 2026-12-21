@@ -1,0 +1,54 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-gkv9nrqy\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-gkv9nrqy\main.py", line 5, in classifyNumber
+    if x % i == 0:
+       ^
+NameError: name 'x' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-1c2yyw7y\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-1c2yyw7y\main.py", line 5, in classifyNumber
+    if x % i == 0:
+       ^
+NameError: name 'x' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-xqewzkyw\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-xqewzkyw\main.py", line 5, in classifyNumber
+    if x % i == 0:
+       ^
+NameError: name 'x' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-su58gjro\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-su58gjro\main.py", line 5, in classifyNumber
+    if x % i == 0:
+       ^
+NameError: name 'x' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-rdj3kyyw\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-rdj3kyyw\main.py", line 5, in classifyNumber
+    if x % i == 0:
+       ^
+NameError: name 'x' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-wdbehxxd\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-wdbehxxd\main.py", line 5, in classifyNumber
+    if x % i == 0:
+       ^
+NameError: name 'x' is not defined

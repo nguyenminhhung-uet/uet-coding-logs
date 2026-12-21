@@ -1,0 +1,90 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-idhucbqk\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-ms1805l2\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-l_137j6_\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-092g6ws9\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-68rr_bw6\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-cwmxzrvc\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-mgfv_z0z\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-9q68mmkk\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-80h4_hzo\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-rar0t8ty\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-ijm4e9fw\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-91egje_d\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-0sbkvtxx\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-bf8b0r1t\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-yft5491l\main.py", line 13, in <module>
+    if n is is_prime():
+            ~~~~~~~~^^
+TypeError: is_prime() missing 1 required positional argument: 'x'

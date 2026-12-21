@@ -1,0 +1,12 @@
+a, b, c = map(int, input().split())
+delta = (b/2)**2 - a * c
+if a == 0:
+  print(f"Nghiem x = {(-c)/b}")
+else:
+  if delta < 0:
+    print("Vo nghiem")
+  elif delta = 0:
+    print(f"Nghiem kep x = {(-b)/2*a}")
+  else:
+    print(f"Nghiem x1 = {(-(b/2) + delta**0.5)/a}, x2 ={(-(b/2) - delta**0.5)/a}")
+  

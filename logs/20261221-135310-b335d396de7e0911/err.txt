@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-h8ssqgdh\main.py", line 8
+    elif delta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-vydtq3j3\main.py", line 8
+    elif delta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-q22vg2ys\main.py", line 8
+    elif delta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-lvnnglxx\main.py", line 8
+    elif delta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-7ckghvqb\main.py", line 8
+    elif delta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #6 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-a9ai1hpw\main.py", line 8
+    elif delta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #7 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-ca028gmf\main.py", line 8
+    elif delta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #8 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-_s6sq10e\main.py", line 8
+    elif delta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #9 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-t9edmnal\main.py", line 8
+    elif delta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #10 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-fcr8ecny\main.py", line 8
+    elif delta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

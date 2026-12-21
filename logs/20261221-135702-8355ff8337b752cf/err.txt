@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-cbvd845a\main.py", line 11
+    print(f"Nghiem x1 = {((-(b/2) + delta**0.5)/a):.2f}, x2 ={((-(b/2) - delta**0.5)/a}):.2f")
+                                                                                      ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
+=== #2 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-nrnc846t\main.py", line 11
+    print(f"Nghiem x1 = {((-(b/2) + delta**0.5)/a):.2f}, x2 ={((-(b/2) - delta**0.5)/a}):.2f")
+                                                                                      ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
+=== #3 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-2qvjeo1b\main.py", line 11
+    print(f"Nghiem x1 = {((-(b/2) + delta**0.5)/a):.2f}, x2 ={((-(b/2) - delta**0.5)/a}):.2f")
+                                                                                      ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
+=== #4 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-eex3vz71\main.py", line 11
+    print(f"Nghiem x1 = {((-(b/2) + delta**0.5)/a):.2f}, x2 ={((-(b/2) - delta**0.5)/a}):.2f")
+                                                                                      ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
+=== #5 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-c10a_485\main.py", line 11
+    print(f"Nghiem x1 = {((-(b/2) + delta**0.5)/a):.2f}, x2 ={((-(b/2) - delta**0.5)/a}):.2f")
+                                                                                      ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
+=== #6 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-sz31k2t8\main.py", line 11
+    print(f"Nghiem x1 = {((-(b/2) + delta**0.5)/a):.2f}, x2 ={((-(b/2) - delta**0.5)/a}):.2f")
+                                                                                      ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
+=== #7 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-yplnf1un\main.py", line 11
+    print(f"Nghiem x1 = {((-(b/2) + delta**0.5)/a):.2f}, x2 ={((-(b/2) - delta**0.5)/a}):.2f")
+                                                                                      ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
+=== #8 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-jblb_yrv\main.py", line 11
+    print(f"Nghiem x1 = {((-(b/2) + delta**0.5)/a):.2f}, x2 ={((-(b/2) - delta**0.5)/a}):.2f")
+                                                                                      ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
+=== #9 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-c5hke_7s\main.py", line 11
+    print(f"Nghiem x1 = {((-(b/2) + delta**0.5)/a):.2f}, x2 ={((-(b/2) - delta**0.5)/a}):.2f")
+                                                                                      ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
+=== #10 ===
+  File "C:\Users\LOQ\AppData\Local\Temp\py-run-m7rb2p16\main.py", line 11
+    print(f"Nghiem x1 = {((-(b/2) + delta**0.5)/a):.2f}, x2 ={((-(b/2) - delta**0.5)/a}):.2f")
+                                                                                      ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
